@@ -6,9 +6,11 @@
 
 **Security from day one.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-calcosoft-181717?style=for-the-badge&logo=github)](https://github.com/calcosoft)
+[![GitHub](https://img.shields.io/badge/GitHub-calcosoft-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/calcosoft)
 [![Cardenfy](https://img.shields.io/badge/Cardenfy-Plataforma_SaaS-635BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cardenfy.alcosoft.app)
-[![Microsoft Partner](https://img.shields.io/badge/Microsoft-Partner-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white)](#microsoft-365)
+[![Microsoft Partner](https://img.shields.io/badge/Microsoft-Partner-5E5E5E?style=for-the-badge&logo=microsoft&logoColor=white)](#-microsoft-365)
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-Opiluky-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=111927)](https://profile.hackthebox.com/profile/019f6fcc-f3e3-7087-907e-d646f0424f68)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Opiluky-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/opiluky)
 
 </div>
 
@@ -46,16 +48,15 @@ Entre sus principales características se encuentran:
 - Compartición mediante QR, NFC, URL pública y Wallet.
 - Arquitectura multi-tenant.
 - Autenticación y control de acceso.
-- Row Level Security con PostgreSQL.
+- Aislamiento de datos mediante Row Level Security.
 - Analítica de visitas e interacciones.
 - Modo de demostración público.
-- Integración con Stripe.
-- Preparación para aplicación móvil.
+- Integración de pagos con Stripe.
+- Preparación para aplicación móvil iOS y Android.
 
 <div align="center">
 
-[![Repositorio](https://img.shields.io/badge/GitHub-Cardenfy_Platform-181717?style=for-the-badge&logo=github)](https://github.com/calcosoft/cardenfy-platform)
-
+[![Repositorio](https://img.shields.io/badge/GitHub-Cardenfy_Platform-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/calcosoft/cardenfy-platform)
 [![Visitar Cardenfy](https://img.shields.io/badge/Visitar-Cardenfy-635BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cardenfy.alcosoft.app)
 
 </div>
@@ -73,17 +74,63 @@ Mis principales áreas de trabajo incluyen:
 - Exchange Online y correo empresarial.
 - SharePoint Online y OneDrive.
 - Microsoft Teams.
-- Gestión de licencias.
-- Seguridad, MFA y control de acceso.
+- Gestión y optimización de licencias.
+- Autenticación multifactor y acceso condicional.
 - Protección y administración de dispositivos.
-- Automatización con PowerShell.
+- Automatización mediante PowerShell.
 - Integración con servicios cloud y entornos híbridos.
+
+---
+
+## 🛡️ Ciberseguridad
+
+La ciberseguridad forma parte transversal de mi trabajo, tanto en la administración de infraestructuras como en el diseño y desarrollo de aplicaciones.
+
+Mis áreas de interés incluyen:
+
+- Seguridad de aplicaciones web y APIs.
+- Gestión de identidades y accesos.
+- Arquitectura segura.
+- Seguridad ofensiva y análisis de vulnerabilidades.
+- DevSecOps y seguridad en el ciclo de desarrollo.
+- Protección de entornos Microsoft 365.
+- Hardening de sistemas y servicios.
+- Formación y concienciación en ciberseguridad.
+
+### Plataformas
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### Hack The Box
+
+**Pro Hacker · @Opiluky**
+
+Laboratorios prácticos, seguridad ofensiva, explotación de vulnerabilidades y resolución de máquinas.
+
+[![Ver perfil de Hack The Box](https://img.shields.io/badge/Ver_perfil-Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=111927)](https://profile.hackthebox.com/profile/019f6fcc-f3e3-7087-907e-d646f0424f68)
+
+</td>
+<td width="50%" valign="top">
+
+#### TryHackMe
+
+**[0x8] [HACKER] · @Opiluky**
+
+Aprendizaje práctico de ciberseguridad, redes, pentesting y análisis de sistemas.
+
+[![Ver perfil de TryHackMe](https://img.shields.io/badge/Ver_perfil-TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/opiluky)
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🛠️ Tecnologías
 
-### Desarrollo frontend
+### Frontend y aplicaciones móviles
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -106,8 +153,9 @@ Mis principales áreas de trabajo incluyen:
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### Microsoft
+### Ecosistema Microsoft
 
 ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
@@ -120,7 +168,8 @@ Mis principales áreas de trabajo incluyen:
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Hack The Box](https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=111927)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
 
 ---
 
